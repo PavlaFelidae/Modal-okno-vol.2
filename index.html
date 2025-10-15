@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal okno</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Cream+Soda&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="header">
+      <a class="logo" href="">LOGO</a>
+      <nav>
+        <ul class="navList">
+          <li class="navItem"><a href="">About</a></li>
+          <li class="navItem"><a href="">Our team</a></li>
+          <li class="navItem"><a href="">Product</a></li>
+          <li class="navItem"><a href="">Contact</a></li>
+        </ul>
+        <div class="ham" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <button class="openModal" id="openModal">Apply</button>
+    </main>
+    <div class="modal" id="modal">
+     <div class="modal-content">
+        <span class="close" id="closeModal"><div class="cross">&#10060;</div></span>
+        <form class="form">
+            <h2>Contact us!</h2>
+            <label for="name" >Name:</label>
+                <input type="email" name="email" placeholder="Steewe">
+            <label for="name" >Email:</label>
+                <input type="email" name="email" placeholder="email@gmail.com">
+            <label for="name" >Your message:</label>
+            <textarea  rows="8" placeholder="Write your message here"></textarea>
+            <button class="btn">Send</button>
+        </form>
+     </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
